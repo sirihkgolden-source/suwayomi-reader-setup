@@ -11,3 +11,5 @@ Settings → Appearance → Language → 繁體中文。
 注意：唔預載任何來源擴充，內容版權由來源站負責，請自行判斷倉庫同來源是否合法。
 ## 移除
 刪 %LOCALAPPDATA%\SuwayomiReader、%LOCALAPPDATA%\Tachidesk 同桌面捷徑。
+## SmartScreen 藍窗提示
+安裝檔未有數碼簽名，Windows SmartScreen 可能彈藍色警告窗，撳「其他資訊 → 仍要執行」即可，唔係病毒；來源係官方 Suwayomi 下載並驗證 SHA256。
