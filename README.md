@@ -6,8 +6,13 @@
 撳桌面「Suwayomi Manga Reader」捷徑，介面 http://127.0.0.1:4567
 ## 繁體中文介面
 Settings → Appearance → Language → 繁體中文。
-## 加入擴充倉庫
-預設冇任何來源，自己加：Settings → Browse → Extension stores → 貼上 index.pb 網址 → 儲存，再去 Browse → Extensions 安裝來源。
+## 加擴充倉庫（Keiyoushi）
+預設冇任何來源，自己加：
+
+### 1. 喺 Settings 入面搵 Browse / Extension stores（視乎 WebUI 版本名稱）
+### 2. 貼上 [https://github.com/keiyoushi/extensions/raw/repo/index.pb](https://github.com/keiyoushi/extensions/raw/repo/index.pb) 並儲存
+### 3. 再去 Browse → Extensions 安裝來源
+
 注意：唔預載任何來源擴充，內容版權由來源站負責，請自行判斷倉庫同來源是否合法。
 ## 移除
 刪 %LOCALAPPDATA%\SuwayomiReader、%LOCALAPPDATA%\Tachidesk 同桌面捷徑。
